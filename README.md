@@ -11,12 +11,31 @@ Shorts. The core has **no heavy dependencies**: no torch, no whisper required.
 [![Python](https://img.shields.io/pypi/pyversions/karaoke-subs.svg)](https://pypi.org/project/karaoke-subs/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+## Requirements
+
+- **Python 3.9+** (the core has no other required dependencies).
+- *(optional)* **faster-whisper** — only if you use the built-in `transcribe()`
+  helper; installed via the `[whisper]` extra below.
+- *(optional)* **ffmpeg** — only to burn the subtitles onto a video. Download it
+  from [ffmpeg.org/download.html](https://ffmpeg.org/download.html).
+
+Check your Python with `python --version`. No Python yet? Get it from
+[python.org/downloads](https://www.python.org/downloads/).
+
 ## Install
 
 ```bash
 pip install karaoke-subs
 # with the optional one-call Whisper helper:
 pip install "karaoke-subs[whisper]"
+```
+
+To install from source instead:
+
+```bash
+git clone https://github.com/DorXmoon/karaoke-subs.git
+cd karaoke-subs
+pip install -e .
 ```
 
 ## Quick start
